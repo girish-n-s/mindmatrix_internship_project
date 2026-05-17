@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Namma platform</string>
+    <string name="play_announcement">Play Announcement</string>
+    <string name="platform_text">Platform: —</string>
+    <string name="platform_dynamic">Platform: %1$s</string>
+</resources>

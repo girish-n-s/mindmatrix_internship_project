@@ -1,0 +1,77 @@
+{
+  "stations": [
+    {
+      "name": "Mysuru",
+      "trains": [
+        {
+          "train_no": "12627",
+          "train_name": "Karnataka Express",
+          "platform": "5",
+          "time": "10:45 AM",
+          "status": "On Time",
+          "coaches": ["Engine", "SLR", "General", "S1", "S2", "B1", "A1"]
+        },
+        {
+          "train_no": "17326",
+          "train_name": "Vishwamanava Express",
+          "platform": "3",
+          "time": "10:45 AM",
+          "status": "Delayed",
+          "delay time": 10,
+          "coaches": ["Engine", "General", "S1", "S2", "S3"]
+        }
+      ]
+    },
+    {
+      "name": "Bengaluru(bng)",
+      "trains": [
+        {
+          "train_no": "12627",
+          "train_name": "Karnataka Express",
+          "platform": "5",
+          "time": "10:45 AM",
+          "status": "Delayed",
+          "delay time": 20,
+          "coaches": ["Engine", "SLR", "General", "S1", "S2", "S3", "S4", "B1", "B2", "A1", "H1"]
+        },
+        {
+          "train_no": "16515",
+          "train_name": "Karwar Express",
+          "platform": "7",
+          "time": "10:45 AM",
+          "status": "On Time",
+          "delay time": 0,
+          "coaches": ["Engine", "General", "S1", "S2", "S3", "B1"]
+        }
+      ]
+    },
+    {
+      "name": "Hubli",
+      "trains": [
+        {
+          "train_no": "17392",
+          "train_name": "Hubli Express",
+          "platform": "2",
+          "time": "10:45 AM",
+          "status": "Delayed",
+          "delay time": 15,
+          "coaches": ["Engine", "General", "S1", "S2"]
+        }
+      ]
+    },
+    {
+      "name": "Mangalore",
+      "trains": [
+        {
+          "train_no": "16346",
+          "train_name": "Netravati Express",
+          "platform": "4",
+          "time": "10:45 AM",
+          "status": "On Time",
+          "delay time": 0,
+          "coaches": ["Engine", "SLR", "General", "S1", "S2", "S3", "B1", "A1"]
+        }
+      ]
+    }
+  ]
+}
